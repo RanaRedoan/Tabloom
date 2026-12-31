@@ -65,5 +65,5 @@ Open **File › Open sample data** to explore every feature with a made-up house
 ---
 
 <p align="center">
-  Developed by Rana Redoan · <a href="mailto:redoanhossain630@gmail.com">redoanhossain630@gmail.com</a>
+  <a href="https://mytabloom.com">mytabloom.com</a> · <a href="mailto:support@mytabloom.com">support@mytabloom.com</a>
 </p>
